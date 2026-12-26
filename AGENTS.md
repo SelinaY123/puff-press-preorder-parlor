@@ -1,3 +1,9 @@
+## Project rules
+
+- All storefront content (products, bundle, FAQ, checkout links) lives in `src/data/products.ts`; pages only render it. Why: the owner edits copy, prices and links in one place.
+- Product photos are CDN pointers in `src/assets/*.asset.json`, never binaries in the repo. Why: keeps the repo light.
+- The waitlist form writes straight from the browser with an insert-only rule; visitors can never read the list. Why: no server step needed, and emails stay private.
+
 <!-- LOVABLE:BEGIN -->
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting

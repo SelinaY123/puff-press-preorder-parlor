@@ -156,8 +156,8 @@ function Index() {
 
 function BundleCard() {
   return (
-    <article className="col-span-2 grid overflow-hidden rounded-[1.75rem] bg-oatmeal shadow-soft md:grid-cols-2 lg:col-span-4">
-      <div className="grid grid-cols-3 gap-1.5 p-1.5 md:gap-2 md:p-2">
+    <article className="col-span-2 grid overflow-hidden rounded-[1.75rem] bg-oatmeal shadow-soft md:grid-cols-[1.2fr_1fr] lg:col-span-4">
+      <div className="grid grid-cols-3 gap-1.5 self-center p-1.5 md:gap-2 md:p-3">
         {bundle.images.map((image) => (
           <img
             key={image.src}
@@ -165,8 +165,7 @@ function BundleCard() {
             alt={image.alt}
             width={864}
             height={1152}
-            loading="lazy"
-            className="aspect-[3/4] h-full w-full rounded-[1.25rem] object-cover"
+            className="aspect-[3/4] w-full min-w-0 rounded-[1.25rem] object-cover"
           />
         ))}
       </div>

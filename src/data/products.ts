@@ -1,17 +1,11 @@
-/**
- * Product photos live in public/images/. Filenames are all lowercase with
- * hyphens and must match these paths exactly (hosting is case-sensitive).
- */
-const IMAGES = {
-  blueberryToast: "/images/blueberry-toast.png",
-  butterToast: "/images/butter-toast.png",
-  pinkDonut: "/images/pink-donut.png",
-  pip: "/images/pip.png",
-  purpleDragonfruit: "/images/purple-dragonfruit.png",
-  redDragonfruit: "/images/red-dragonfruit.png",
-  saltedEgg: "/images/salted-egg.png",
-  tanghulu: "/images/tanghulu.png",
-} as const;
+import blueberryToast from "@/assets/blueberry-toast.png.asset.json";
+import butterToast from "@/assets/butter-toast.png.asset.json";
+import pinkDonut from "@/assets/pink-donut.png.asset.json";
+import pip from "@/assets/pip.png.asset.json";
+import purpleDragonfruit from "@/assets/purple-dragonfruit.png.asset.json";
+import redDragonfruit from "@/assets/red-dragonfruit.png.asset.json";
+import saltedEgg from "@/assets/salted-egg.png.asset.json";
+import tanghulu from "@/assets/tanghulu.png.asset.json";
 
 /**
  * Checkout links: the live Stripe Payment Link for each item. To change one,
@@ -31,7 +25,7 @@ export const PAYMENT_LINKS = {
 
 export const PRODUCT_LABEL = "Batch 1 Pre-order • Ships in 10–14 business days";
 
-export const heroImage = IMAGES.pinkDonut;
+export const heroImage = pinkDonut.url;
 
 export type Product = {
   id: string;
@@ -51,9 +45,9 @@ export const bundle = {
   description:
     "Pick your favorite toast + a sweet or crunchy treat, and get a Pip pocket charm included. Ships in 10–14 business days.",
   images: [
-    { src: IMAGES.butterToast, alt: "Butter Toast" },
-    { src: IMAGES.tanghulu, alt: "Crunchy Tanghulu skewer" },
-    { src: IMAGES.pip, alt: "Pip pocket charms" },
+    { src: butterToast.url, alt: "Butter Toast" },
+    { src: tanghulu.url, alt: "Crunchy Tanghulu skewer" },
+    { src: pip.url, alt: "Pip pocket charms" },
   ],
   paymentLink: PAYMENT_LINKS.bundle,
 };
@@ -64,7 +58,7 @@ export const products: Product[] = [
     title: "Pink Frosting Donut (with Star & Bell Charm)",
     price: "$14.99",
     note: "Piped frosting texture with a tiny pink star & jingling bell bag charm.",
-    image: IMAGES.pinkDonut,
+    image: pinkDonut.url,
     paymentLink: PAYMENT_LINKS.pinkDonut,
   },
   {
@@ -72,7 +66,7 @@ export const products: Product[] = [
     title: "Blueberry Cloud Toast",
     price: "$14.99",
     note: "Soft lavender-pink cream texture with whole blueberry details on dark cocoa toast.",
-    image: IMAGES.blueberryToast,
+    image: blueberryToast.url,
     paymentLink: PAYMENT_LINKS.blueberryToast,
   },
   {
@@ -80,7 +74,7 @@ export const products: Product[] = [
     title: "Butter Toast",
     price: "$14.99",
     note: "Golden toasted edges with creamy butter, sesame & nori-style desk detail.",
-    image: IMAGES.butterToast,
+    image: butterToast.url,
     paymentLink: PAYMENT_LINKS.butterToast,
   },
   {
@@ -88,7 +82,7 @@ export const products: Product[] = [
     title: "Salted Egg Yolk",
     price: "$14.99",
     note: "Satisfying surprise-inside vibe with glossy golden yolk texture.",
-    image: IMAGES.saltedEgg,
+    image: saltedEgg.url,
     paymentLink: PAYMENT_LINKS.saltedEgg,
   },
   {
@@ -96,7 +90,7 @@ export const products: Product[] = [
     title: "Crystal Dragon Fruit — Red",
     price: "$14.99",
     note: "Crystal-clear jelly feel with vibrant magenta-pink speckled core.",
-    image: IMAGES.redDragonfruit,
+    image: redDragonfruit.url,
     paymentLink: PAYMENT_LINKS.redDragonfruit,
   },
   {
@@ -104,7 +98,7 @@ export const products: Product[] = [
     title: "Crystal Dragon Fruit — Purple",
     price: "$14.99",
     note: "Crystal-clear jelly feel with dreamy purple speckled core.",
-    image: IMAGES.purpleDragonfruit,
+    image: purpleDragonfruit.url,
     paymentLink: PAYMENT_LINKS.purpleDragonfruit,
   },
   {
@@ -112,7 +106,7 @@ export const products: Product[] = [
     title: "Crunchy Tanghulu (3-Piece Skewer)",
     price: "$14.99",
     note: "Sugar-coated candied hawthorn look with ultra-satisfying tactile crunch.",
-    image: IMAGES.tanghulu,
+    image: tanghulu.url,
     paymentLink: PAYMENT_LINKS.tanghulu,
   },
   {
@@ -121,7 +115,7 @@ export const products: Product[] = [
     price: "$6.99",
     priceNote: "Solo: $9.99",
     note: "Tiny clear jelly mascot made to clip onto your tote or keep on your desk.",
-    image: IMAGES.pip,
+    image: pip.url,
     paymentLink: PAYMENT_LINKS.pip,
   },
 ];

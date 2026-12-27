@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
+import { ProductImage } from "@/components/site/ProductImage";
 import { WaitlistForm } from "@/components/site/WaitlistForm";
 import {
   Accordion,
@@ -77,12 +78,10 @@ function Index() {
           </div>
           <div>
             <div className="overflow-hidden rounded-[2rem] bg-oatmeal shadow-soft">
-              <img
+              <ProductImage
                 src={heroImage}
                 alt="Pink frosting donut squishy with a pink star and bell charm on cream linen"
-                width={864}
-                height={1152}
-                fetchPriority="high"
+                priority
                 className="aspect-square w-full object-cover md:aspect-[4/5]"
               />
             </div>
@@ -159,12 +158,10 @@ function BundleCard() {
     <article className="col-span-2 grid overflow-hidden rounded-[1.75rem] bg-oatmeal shadow-soft md:grid-cols-[1.2fr_1fr] lg:col-span-4">
       <div className="grid grid-cols-3 gap-1.5 self-center p-1.5 md:gap-2 md:p-3">
         {bundle.images.map((image) => (
-          <img
+          <ProductImage
             key={image.src}
             src={image.src}
             alt={image.alt}
-            width={864}
-            height={1152}
             className="aspect-[3/4] w-full min-w-0 rounded-[1.25rem] object-cover"
           />
         ))}
@@ -199,12 +196,9 @@ function ProductCard({ product }: { product: Product }) {
   return (
     <article className="flex min-w-0 flex-col">
       <div className="overflow-hidden rounded-[1.25rem] bg-oatmeal">
-        <img
+        <ProductImage
           src={product.image}
           alt={product.title}
-          width={864}
-          height={1152}
-          loading="lazy"
           className="aspect-[3/4] w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
         />
       </div>

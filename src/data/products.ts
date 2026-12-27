@@ -1,17 +1,4 @@
-/**
- * Product photos: files in public/images/. The path must match the filename
- * exactly, capitals included.
- */
-const IMAGES = {
-  blueberryToast: "/images/blueberry_toast.PNG",
-  butterToast: "/images/Butter_toast.PNG",
-  pinkDonut: "/images/Pink_donut.PNG",
-  pip: "/images/Pip.PNG",
-  purpleDragonfruit: "/images/Purple_Dragonfruit.PNG",
-  redDragonfruit: "/images/Red_Dragonfruit.PNG",
-  saltedEgg: "/images/Salted_egg.PNG",
-  tanghulu: "/images/tanghulu.PNG",
-} as const;
+import { PRODUCT_IMAGES as IMAGES } from "./productImages";
 
 /**
  * Checkout links: the live Stripe Payment Link for each item. To change one,

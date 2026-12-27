@@ -14,19 +14,19 @@ const IMAGES = {
 } as const;
 
 /**
- * Checkout links. These are placeholders: replace each one with the real
- * Stripe Payment Link for that item. Nothing else needs to change.
+ * Checkout links: the live Stripe Payment Link for each item. To change one,
+ * replace its link here. Nothing else needs to change.
  */
 export const PAYMENT_LINKS = {
-  bundle: "https://buy.stripe.com/REPLACE_BUNDLE_LINK",
-  pinkDonut: "https://buy.stripe.com/REPLACE_PINK_DONUT_LINK",
-  blueberryToast: "https://buy.stripe.com/REPLACE_BLUEBERRY_TOAST_LINK",
-  butterToast: "https://buy.stripe.com/REPLACE_BUTTER_TOAST_LINK",
-  saltedEgg: "https://buy.stripe.com/REPLACE_SALTED_EGG_LINK",
-  redDragonfruit: "https://buy.stripe.com/REPLACE_RED_DRAGONFRUIT_LINK",
-  purpleDragonfruit: "https://buy.stripe.com/REPLACE_PURPLE_DRAGONFRUIT_LINK",
-  tanghulu: "https://buy.stripe.com/REPLACE_TANGHULU_LINK",
-  pip: "https://buy.stripe.com/REPLACE_PIP_LINK",
+  bundle: "https://buy.stripe.com/fZu28t65pddT1tRdvQ33W00",
+  pinkDonut: "https://buy.stripe.com/4gM6oJ51la1H8Wj3Vg33W01",
+  blueberryToast: "https://buy.stripe.com/cNidRb8dx3DjegD1N833W02",
+  butterToast: "https://buy.stripe.com/14AfZjeBVb5LegD9fA33W03",
+  saltedEgg: "https://buy.stripe.com/3cIaEZbpJ3DjfkH4Zk33W04",
+  redDragonfruit: "https://buy.stripe.com/14A7sNbpJ6Pv8Wj4Zk33W05",
+  purpleDragonfruit: "https://buy.stripe.com/6oU00l9hBfm1egDcrM33W06",
+  tanghulu: "https://buy.stripe.com/8x2aEZ8dx3Dj3BZezU33W07",
+  pip: "https://buy.stripe.com/9B6eVf8dxddTegD4Zk33W08",
 } as const;
 
 export const PRODUCT_LABEL = "Batch 1 Pre-order • Ships in 10–14 business days";
